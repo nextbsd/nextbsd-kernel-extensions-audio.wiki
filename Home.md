@@ -1,5 +1,3 @@
-> These are developer notes. To use NextBSD, see the [documentation](https://www.nextbsd.org/documentation/).
-
 # nextbsd-kernel-extensions-audio
 
 Audio kernel extensions for NextBSD, starting with **Intel Sound Open Firmware (SOF) +
